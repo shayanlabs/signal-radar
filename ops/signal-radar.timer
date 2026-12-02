@@ -1,0 +1,10 @@
+[Unit]
+Description=Run Signal Radar every morning
+
+[Timer]
+# 06:00 local time. Persistent: runs at the next boot if the computer was off.
+OnCalendar=*-*-* 06:00:00
+Persistent=true
+
+[Install]
+WantedBy=timers.target

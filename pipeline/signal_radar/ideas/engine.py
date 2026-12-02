@@ -48,10 +48,20 @@ def parse_ideas(text: str, items: list[Item]) -> list[Idea]:
             "generated_by": "llm",
         }
         try:
-            ideas.append(Idea(**data))
+            idea = Idea(**data)
         except (ValidationError, TypeError):
             continue
+        ideas.append(_with_tiny_ai_tag(idea, items))
     return ideas
+
+
+def _with_tiny_ai_tag(idea: Idea, items: list[Item]) -> Idea:
+    """Add the 🔥 tiny-ai tag ourselves: do not rely on the model remembering to."""
+    inspired_by_tiny = any("tiny-ai" in i.tags for i in items if i.url in idea.evidence)
+    small_hardware = idea.hardware in {"esp32", "raspberry-pi"}
+    if "tiny-ai" not in idea.tags and (inspired_by_tiny or small_hardware):
+        idea.tags = [*idea.tags, "tiny-ai"]
+    return idea
 
 
 def template_idea(item: Item) -> Idea:

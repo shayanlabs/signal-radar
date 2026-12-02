@@ -111,3 +111,21 @@ def test_template_idea_marks_tiny_ai_items():
     item = make_item("Quantized model on an ESP32", "https://a.com/tiny", tags=["tiny-ai"])
     result = template_idea(item)
     assert "tiny-ai" in result.tags and result.hardware == "esp32"
+
+
+def test_tiny_ai_tag_is_added_for_small_hardware_and_tiny_news():
+    items = [
+        make_item("Quantized model on an ESP32", "https://a.com/tiny", tags=["tiny-ai"]),
+        make_item("Plain news about budgets", "https://a.com/plain"),
+    ]
+    reply = json.dumps(
+        {
+            "ideas": [
+                idea("Idea inspired by tiny news here", evidence=[1]),
+                idea("Idea on small hardware here", hardware="raspberry-pi", evidence=[2]),
+                idea("Idea about plain things here", evidence=[2]),
+            ]
+        }
+    )
+    tags = [i.tags for i in parse_ideas(reply, items)]
+    assert tags == [["tiny-ai"], ["tiny-ai"], []]

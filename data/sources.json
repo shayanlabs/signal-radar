@@ -1,0 +1,517 @@
+{
+  "sources": [
+    {
+      "id": "arxiv-cs-lg",
+      "name": "arXiv cs.LG",
+      "topic": "ai",
+      "type": "rss",
+      "url": "https://rss.arxiv.org/rss/cs.LG",
+      "enabled": true,
+      "terms": ""
+    },
+    {
+      "id": "arxiv-cs-ai",
+      "name": "arXiv cs.AI",
+      "topic": "ai",
+      "type": "rss",
+      "url": "https://rss.arxiv.org/rss/cs.AI",
+      "enabled": true,
+      "terms": ""
+    },
+    {
+      "id": "arxiv-cs-cl",
+      "name": "arXiv cs.CL",
+      "topic": "ai",
+      "type": "rss",
+      "url": "https://rss.arxiv.org/rss/cs.CL",
+      "enabled": true,
+      "terms": ""
+    },
+    {
+      "id": "arxiv-cs-cv",
+      "name": "arXiv cs.CV",
+      "topic": "ai",
+      "type": "rss",
+      "url": "https://rss.arxiv.org/rss/cs.CV",
+      "enabled": true,
+      "terms": ""
+    },
+    {
+      "id": "arxiv-cs-ar",
+      "name": "arXiv cs.AR",
+      "topic": "tiny",
+      "type": "rss",
+      "url": "https://rss.arxiv.org/rss/cs.AR",
+      "enabled": true,
+      "terms": ""
+    },
+    {
+      "id": "arxiv-cs-ro",
+      "name": "arXiv cs.RO",
+      "topic": "ai",
+      "type": "rss",
+      "url": "https://rss.arxiv.org/rss/cs.RO",
+      "enabled": true,
+      "terms": ""
+    },
+    {
+      "id": "hugging-face-blog",
+      "name": "Hugging Face blog",
+      "topic": "ai",
+      "type": "rss",
+      "url": "https://huggingface.co/blog/feed.xml",
+      "enabled": true,
+      "terms": ""
+    },
+    {
+      "id": "openai-news",
+      "name": "OpenAI news",
+      "topic": "ai",
+      "type": "rss",
+      "url": "https://openai.com/news/rss.xml",
+      "enabled": true,
+      "terms": ""
+    },
+    {
+      "id": "google-ai-blog",
+      "name": "Google AI blog",
+      "topic": "ai",
+      "type": "rss",
+      "url": "https://blog.google/technology/ai/rss/",
+      "enabled": true,
+      "terms": ""
+    },
+    {
+      "id": "google-deepmind",
+      "name": "Google DeepMind",
+      "topic": "ai",
+      "type": "rss",
+      "url": "https://deepmind.google/blog/rss.xml",
+      "enabled": true,
+      "terms": ""
+    },
+    {
+      "id": "nvidia-blog",
+      "name": "NVIDIA blog",
+      "topic": "ai",
+      "type": "rss",
+      "url": "https://blogs.nvidia.com/feed/",
+      "enabled": true,
+      "terms": ""
+    },
+    {
+      "id": "mit-news-ai",
+      "name": "MIT News AI",
+      "topic": "ai",
+      "type": "rss",
+      "url": "https://news.mit.edu/topic/mitartificial-intelligence2-rss.xml",
+      "enabled": true,
+      "terms": ""
+    },
+    {
+      "id": "bair-blog",
+      "name": "BAIR blog",
+      "topic": "ai",
+      "type": "rss",
+      "url": "https://bair.berkeley.edu/blog/feed.xml",
+      "enabled": true,
+      "terms": ""
+    },
+    {
+      "id": "the-gradient",
+      "name": "The Gradient",
+      "topic": "ai",
+      "type": "rss",
+      "url": "https://thegradient.pub/rss/",
+      "enabled": true,
+      "terms": ""
+    },
+    {
+      "id": "import-ai",
+      "name": "Import AI",
+      "topic": "ai",
+      "type": "rss",
+      "url": "https://importai.substack.com/feed",
+      "enabled": true,
+      "terms": ""
+    },
+    {
+      "id": "simon-willison",
+      "name": "Simon Willison",
+      "topic": "ai",
+      "type": "rss",
+      "url": "https://simonwillison.net/atom/everything/",
+      "enabled": true,
+      "terms": ""
+    },
+    {
+      "id": "lilian-weng",
+      "name": "Lilian Weng",
+      "topic": "ai",
+      "type": "rss",
+      "url": "https://lilianweng.github.io/index.xml",
+      "enabled": true,
+      "terms": ""
+    },
+    {
+      "id": "ahead-of-ai",
+      "name": "Ahead of AI",
+      "topic": "ai",
+      "type": "rss",
+      "url": "https://magazine.sebastianraschka.com/feed",
+      "enabled": true,
+      "terms": ""
+    },
+    {
+      "id": "dev-to-ai",
+      "name": "dev.to AI",
+      "topic": "ai",
+      "type": "rss",
+      "url": "https://dev.to/feed/tag/ai",
+      "enabled": true,
+      "terms": ""
+    },
+    {
+      "id": "dev-to-machine-learning",
+      "name": "dev.to machine learning",
+      "topic": "ai",
+      "type": "rss",
+      "url": "https://dev.to/feed/tag/machinelearning",
+      "enabled": true,
+      "terms": ""
+    },
+    {
+      "id": "hackaday",
+      "name": "Hackaday",
+      "topic": "tiny",
+      "type": "rss",
+      "url": "https://hackaday.com/blog/feed/",
+      "enabled": true,
+      "terms": ""
+    },
+    {
+      "id": "arduino-blog",
+      "name": "Arduino blog",
+      "topic": "tiny",
+      "type": "rss",
+      "url": "https://blog.arduino.cc/feed/",
+      "enabled": true,
+      "terms": ""
+    },
+    {
+      "id": "raspberry-pi-news",
+      "name": "Raspberry Pi news",
+      "topic": "tiny",
+      "type": "rss",
+      "url": "https://www.raspberrypi.com/news/feed/",
+      "enabled": true,
+      "terms": ""
+    },
+    {
+      "id": "adafruit-blog",
+      "name": "Adafruit blog",
+      "topic": "tiny",
+      "type": "rss",
+      "url": "https://blog.adafruit.com/feed/",
+      "enabled": true,
+      "terms": ""
+    },
+    {
+      "id": "cnx-software",
+      "name": "CNX Software",
+      "topic": "tiny",
+      "type": "rss",
+      "url": "https://www.cnx-software.com/feed/",
+      "enabled": true,
+      "terms": ""
+    },
+    {
+      "id": "espressif-developer",
+      "name": "Espressif developer",
+      "topic": "tiny",
+      "type": "rss",
+      "url": "https://developer.espressif.com/blog/index.xml",
+      "enabled": true,
+      "terms": ""
+    },
+    {
+      "id": "lobsters-hardware",
+      "name": "Lobsters hardware",
+      "topic": "tiny",
+      "type": "rss",
+      "url": "https://lobste.rs/t/hardware.rss",
+      "enabled": true,
+      "terms": ""
+    },
+    {
+      "id": "nasa-news",
+      "name": "NASA news",
+      "topic": "space",
+      "type": "rss",
+      "url": "https://www.nasa.gov/feed/",
+      "enabled": true,
+      "terms": ""
+    },
+    {
+      "id": "nasa-releases",
+      "name": "NASA releases",
+      "topic": "space",
+      "type": "rss",
+      "url": "https://www.nasa.gov/news-release/feed/",
+      "enabled": true,
+      "terms": ""
+    },
+    {
+      "id": "spacenews",
+      "name": "SpaceNews",
+      "topic": "space",
+      "type": "rss",
+      "url": "https://spacenews.com/feed/",
+      "enabled": true,
+      "terms": ""
+    },
+    {
+      "id": "space-com",
+      "name": "Space.com",
+      "topic": "space",
+      "type": "rss",
+      "url": "https://www.space.com/feeds/all",
+      "enabled": true,
+      "terms": ""
+    },
+    {
+      "id": "universe-today",
+      "name": "Universe Today",
+      "topic": "space",
+      "type": "rss",
+      "url": "https://www.universetoday.com/feed",
+      "enabled": true,
+      "terms": ""
+    },
+    {
+      "id": "lobsters",
+      "name": "Lobsters",
+      "topic": "tech",
+      "type": "rss",
+      "url": "https://lobste.rs/rss",
+      "enabled": true,
+      "terms": ""
+    },
+    {
+      "id": "lobsters-ai",
+      "name": "Lobsters AI",
+      "topic": "tech",
+      "type": "rss",
+      "url": "https://lobste.rs/t/ai.rss",
+      "enabled": true,
+      "terms": ""
+    },
+    {
+      "id": "the-register",
+      "name": "The Register",
+      "topic": "tech",
+      "type": "rss",
+      "url": "https://www.theregister.com/headlines.atom",
+      "enabled": true,
+      "terms": ""
+    },
+    {
+      "id": "ars-technica",
+      "name": "Ars Technica",
+      "topic": "tech",
+      "type": "rss",
+      "url": "https://feeds.arstechnica.com/arstechnica/index",
+      "enabled": true,
+      "terms": ""
+    },
+    {
+      "id": "the-verge",
+      "name": "The Verge",
+      "topic": "tech",
+      "type": "rss",
+      "url": "https://www.theverge.com/rss/index.xml",
+      "enabled": true,
+      "terms": ""
+    },
+    {
+      "id": "techcrunch",
+      "name": "TechCrunch",
+      "topic": "tech",
+      "type": "rss",
+      "url": "https://techcrunch.com/feed/",
+      "enabled": true,
+      "terms": ""
+    },
+    {
+      "id": "wired",
+      "name": "Wired",
+      "topic": "tech",
+      "type": "rss",
+      "url": "https://www.wired.com/feed/rss",
+      "enabled": true,
+      "terms": ""
+    },
+    {
+      "id": "ieee-spectrum",
+      "name": "IEEE Spectrum",
+      "topic": "tech",
+      "type": "rss",
+      "url": "https://spectrum.ieee.org/feeds/feed.rss",
+      "enabled": true,
+      "terms": ""
+    },
+    {
+      "id": "mit-technology-review",
+      "name": "MIT Technology Review",
+      "topic": "tech",
+      "type": "rss",
+      "url": "https://www.technologyreview.com/feed/",
+      "enabled": true,
+      "terms": ""
+    },
+    {
+      "id": "phoronix",
+      "name": "Phoronix",
+      "topic": "tech",
+      "type": "rss",
+      "url": "https://www.phoronix.com/rss.php",
+      "enabled": true,
+      "terms": ""
+    },
+    {
+      "id": "hacker-news-front-page",
+      "name": "Hacker News front page",
+      "topic": "tech",
+      "type": "rss",
+      "url": "https://hnrss.org/frontpage?points=100",
+      "enabled": true,
+      "terms": ""
+    },
+    {
+      "id": "google-news-tech",
+      "name": "Google News Tech",
+      "topic": "world",
+      "type": "rss",
+      "url": "https://news.google.com/rss/headlines/section/topic/TECHNOLOGY",
+      "enabled": true,
+      "terms": ""
+    },
+    {
+      "id": "google-news-science",
+      "name": "Google News Science",
+      "topic": "world",
+      "type": "rss",
+      "url": "https://news.google.com/rss/headlines/section/topic/SCIENCE",
+      "enabled": true,
+      "terms": ""
+    },
+    {
+      "id": "google-news-world",
+      "name": "Google News World",
+      "topic": "world",
+      "type": "rss",
+      "url": "https://news.google.com/rss/headlines/section/topic/WORLD",
+      "enabled": true,
+      "terms": ""
+    },
+    {
+      "id": "bbc-technology",
+      "name": "BBC Technology",
+      "topic": "world",
+      "type": "rss",
+      "url": "http://feeds.bbci.co.uk/news/technology/rss.xml",
+      "enabled": true,
+      "terms": ""
+    },
+    {
+      "id": "bbc-science",
+      "name": "BBC Science",
+      "topic": "world",
+      "type": "rss",
+      "url": "http://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
+      "enabled": true,
+      "terms": ""
+    },
+    {
+      "id": "bbc-world",
+      "name": "BBC World",
+      "topic": "world",
+      "type": "rss",
+      "url": "http://feeds.bbci.co.uk/news/world/rss.xml",
+      "enabled": true,
+      "terms": ""
+    },
+    {
+      "id": "npr-technology",
+      "name": "NPR Technology",
+      "topic": "world",
+      "type": "rss",
+      "url": "https://feeds.npr.org/1019/rss.xml",
+      "enabled": true,
+      "terms": ""
+    },
+    {
+      "id": "guardian-technology",
+      "name": "Guardian Technology",
+      "topic": "world",
+      "type": "rss",
+      "url": "https://www.theguardian.com/technology/rss",
+      "enabled": true,
+      "terms": ""
+    },
+    {
+      "id": "product-hunt",
+      "name": "Product Hunt",
+      "topic": "build",
+      "type": "rss",
+      "url": "https://www.producthunt.com/feed",
+      "enabled": true,
+      "terms": ""
+    },
+    {
+      "id": "hacker-news-api",
+      "name": "Hacker News (official API)",
+      "topic": "tech",
+      "type": "hn",
+      "url": "https://hacker-news.firebaseio.com/v0",
+      "enabled": true,
+      "terms": "https://github.com/HackerNews/API"
+    },
+    {
+      "id": "spaceflight-news",
+      "name": "Spaceflight News API",
+      "topic": "space",
+      "type": "spaceflight",
+      "url": "https://api.spaceflightnewsapi.net/v4/articles/",
+      "enabled": true,
+      "terms": "https://api.spaceflightnewsapi.net/v4/docs/"
+    },
+    {
+      "id": "github-new-llm-repos",
+      "name": "GitHub new LLM repos",
+      "topic": "build",
+      "type": "github",
+      "url": "https://api.github.com/search/repositories",
+      "enabled": true,
+      "terms": "https://docs.github.com/en/rest"
+    },
+    {
+      "id": "github-new-tinyml-repos",
+      "name": "GitHub new TinyML repos",
+      "topic": "tiny",
+      "type": "github",
+      "url": "https://api.github.com/search/repositories",
+      "enabled": true,
+      "terms": "https://docs.github.com/en/rest"
+    },
+    {
+      "id": "github-new-esp32-repos",
+      "name": "GitHub new ESP32 repos",
+      "topic": "tiny",
+      "type": "github",
+      "url": "https://api.github.com/search/repositories",
+      "enabled": true,
+      "terms": "https://docs.github.com/en/rest"
+    }
+  ]
+}

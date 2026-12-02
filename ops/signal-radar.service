@@ -1,0 +1,9 @@
+[Unit]
+Description=Signal Radar daily run
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+# Replace %h/projects/signal-radar if you cloned somewhere else.
+ExecStart=%h/projects/signal-radar/ops/daily.sh

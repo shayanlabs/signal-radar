@@ -30,3 +30,6 @@ scratch/
 
 # pipeline cache
 .cache/
+
+# synced copy of ../data (made by scripts/sync-data.mjs before each build)
+web/data/

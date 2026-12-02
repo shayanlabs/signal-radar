@@ -1,0 +1,29 @@
+# secrets
+.env
+.env.*
+!.env.example
+
+# python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+# node / next
+node_modules/
+web/.next/
+web/out/
+web/next-env.d.ts
+
+# editor and os
+.vscode/
+.idea/
+.DS_Store
+
+# local scratch
+scratch/
+*.log

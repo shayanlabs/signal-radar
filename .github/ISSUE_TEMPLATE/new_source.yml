@@ -1,0 +1,28 @@
+name: 📰 Suggest a source
+description: A news source Signal Radar should read
+labels: [source]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Source name
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Feed or API URL
+    validations:
+      required: true
+  - type: dropdown
+    id: topic
+    attributes:
+      label: Topic
+      options: [AI and ML, Tiny and edge AI, Space, Tech, World, Builders]
+    validations:
+      required: true
+  - type: textarea
+    id: terms
+    attributes:
+      label: Terms of use
+      description: Link to the source's terms. Does it allow this kind of reuse?

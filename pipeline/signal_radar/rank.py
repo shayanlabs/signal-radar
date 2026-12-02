@@ -30,7 +30,6 @@ TINY_AI_KEYWORDS = (
     "distillation",
     "small language model",
     "tiny model",
-    "offline",
     "local llm",
     "ollama",
 )

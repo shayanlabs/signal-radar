@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "generated_at": "2026-12-02T19:44:05.180525Z",
+  "generated_at": "2026-12-02T19:50:19.242933Z",
   "model": "ollama:qwen3:1.7b",
   "items": [
     {
@@ -13,7 +13,7 @@
       "published": "2026-12-02T12:37:23Z",
       "summary": "",
       "points": 738,
-      "score": 5.639,
+      "score": 5.6355,
       "tags": []
     },
     {
@@ -26,7 +26,7 @@
       "published": "2026-12-02T15:52:27Z",
       "summary": "",
       "points": 940,
-      "score": 5.6356,
+      "score": 5.6319,
       "tags": []
     },
     {
@@ -39,7 +39,7 @@
       "published": "2026-11-24T02:39:01Z",
       "summary": "Biosignal-guided reinforcement learning for LLM agents: offline organoid neural recordings as policy inputs in a Godot survival game, with paired evaluation.",
       "points": 458,
-      "score": 5.4652,
+      "score": 5.4651,
       "tags": [
         "tiny-ai"
       ]
@@ -54,7 +54,7 @@
       "published": "2026-12-02T16:20:23Z",
       "summary": "",
       "points": 62,
-      "score": 5.3129,
+      "score": 5.3092,
       "tags": []
     },
     {
@@ -67,7 +67,7 @@
       "published": "2026-12-02T08:41:23Z",
       "summary": "",
       "points": 522,
-      "score": 5.1917,
+      "score": 5.1884,
       "tags": []
     },
     {
@@ -80,7 +80,7 @@
       "published": "2026-11-30T03:46:59Z",
       "summary": "LDSR — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v2.4.8).",
       "points": 212,
-      "score": 5.1465,
+      "score": 5.1453,
       "tags": [
         "tiny-ai"
       ]
@@ -95,7 +95,7 @@
       "published": "2026-12-02T14:26:36Z",
       "summary": "TNY Robotics has developed the TNY-360 V2, an open-source hardware, ESP32-S3-powered, 3D-printable quadruped robot dog. It uses twelve modified MG996R servomotors with analog position feedback, a 200Hz motion control loop, and a modular PCB architecture for easier assembly, repair, and hardware expansion. Designed by Paul Loisil for robotics education and development, the robot features two motor…",
       "points": null,
-      "score": 5.1063,
+      "score": 5.1027,
       "tags": [
         "tiny-ai"
       ]
@@ -110,7 +110,7 @@
       "published": "2026-12-02T18:51:35Z",
       "summary": "",
       "points": 21,
-      "score": 5.0405,
+      "score": 5.0366,
       "tags": []
     },
     {
@@ -123,7 +123,7 @@
       "published": "2026-12-02T18:00:41Z",
       "summary": "",
       "points": 119,
-      "score": 4.9981,
+      "score": 4.9942,
       "tags": []
     },
     {
@@ -136,7 +136,7 @@
       "published": "2026-12-02T16:04:33Z",
       "summary": "",
       "points": 121,
-      "score": 4.933,
+      "score": 4.9293,
       "tags": []
     },
     {
@@ -149,7 +149,7 @@
       "published": "2026-12-02T16:47:26Z",
       "summary": "",
       "points": 99,
-      "score": 4.8898,
+      "score": 4.886,
       "tags": []
     },
     {
@@ -162,7 +162,7 @@
       "published": "2026-12-02T15:41:51Z",
       "summary": "",
       "points": 110,
-      "score": 4.8867,
+      "score": 4.883,
       "tags": []
     },
     {
@@ -175,7 +175,7 @@
       "published": "2026-12-02T17:24:35Z",
       "summary": "",
       "points": 90,
-      "score": 4.8797,
+      "score": 4.8759,
       "tags": []
     },
     {
@@ -188,7 +188,7 @@
       "published": "2026-12-02T17:54:06Z",
       "summary": "",
       "points": 81,
-      "score": 4.8617,
+      "score": 4.8578,
       "tags": []
     },
     {
@@ -201,7 +201,7 @@
       "published": "2026-12-02T17:13:01Z",
       "summary": "",
       "points": 87,
-      "score": 4.8609,
+      "score": 4.8571,
       "tags": []
     },
     {
@@ -214,7 +214,7 @@
       "published": "2026-12-02T03:49:59Z",
       "summary": "",
       "points": 288,
-      "score": 4.8412,
+      "score": 4.8383,
       "tags": []
     },
     {
@@ -227,7 +227,7 @@
       "published": "2026-12-02T17:42:25Z",
       "summary": "",
       "points": 75,
-      "score": 4.8281,
+      "score": 4.8242,
       "tags": []
     },
     {
@@ -240,7 +240,7 @@
       "published": "2026-12-02T18:17:12Z",
       "summary": "",
       "points": 59,
-      "score": 4.7675,
+      "score": 4.7636,
       "tags": []
     },
     {
@@ -253,7 +253,7 @@
       "published": "2026-12-02T16:01:47Z",
       "summary": "Asger Kjærholm has built an arcade cabinet that reads brick-shaped cartridges cast in concrete. Each cartridge holds an NFC tag with its own ID. The cabinet reads that ID and starts the matching game already stored on the machine. It runs on a Raspberry Pi with Batocera.linux, a free and open source system for retrogaming […]",
       "points": null,
-      "score": 4.7623,
+      "score": 4.7586,
       "tags": [
         "tiny-ai"
       ]
@@ -268,7 +268,7 @@
       "published": "2026-12-02T18:38:35Z",
       "summary": "",
       "points": 53,
-      "score": 4.7443,
+      "score": 4.7404,
       "tags": []
     },
     {
@@ -281,7 +281,7 @@
       "published": "2026-12-02T18:42:21Z",
       "summary": "",
       "points": 47,
-      "score": 4.7058,
+      "score": 4.7018,
       "tags": []
     },
     {
@@ -294,7 +294,7 @@
       "published": "2026-12-02T19:12:13Z",
       "summary": "Walking biohybrid robots combine embedded electronics with organic muscles Tech Xplore",
       "points": null,
-      "score": 4.6797,
+      "score": 4.6757,
       "tags": [
         "tiny-ai"
       ]
@@ -309,7 +309,7 @@
       "published": "2026-12-02T15:51:19Z",
       "summary": "",
       "points": 56,
-      "score": 4.6608,
+      "score": 4.657,
       "tags": []
     },
     {
@@ -328,21 +328,6 @@
       ]
     },
     {
-      "id": "775f21289292",
-      "title": "GPT-4o mini lists at $0.15 input, but running a fine-tuned version costs twice the base rate.",
-      "url": "https://dev.to/technaom/gpt-4o-mini-lists-at-015-input-but-running-a-fine-tuned-version-costs-twice-the-base-rate-lgb",
-      "source_id": "dev-to-ai",
-      "source": "dev.to AI",
-      "topic": "ai",
-      "published": "2026-12-02T19:31:17Z",
-      "summary": "Fine-tuning is also being wound down, and new training jobs for eligible existing customers end January 6, 2027. Sourced from price tables and OpenAI's pricing details. The facts include no independent speed test for this model. What does a call cost? What does fine-tuning add? Is your fine-tuned model still supported? 📌 PRICE GPT-4o mini (OpenAI) Listed at $0.15 input and $0.6 output in the llmm…",
-      "points": null,
-      "score": 4.5918,
-      "tags": [
-        "tiny-ai"
-      ]
-    },
-    {
       "id": "f9063f5d21d3",
       "title": "AI changes the way open-source projects operate due to security and high submission volumes",
       "url": "https://www.cnx-software.com/2026/12/02/ai-changes-the-way-open-source-projects-operate-due-to-security-and-high-submission-volumes/",
@@ -352,7 +337,22 @@
       "published": "2026-12-02T11:02:23Z",
       "summary": "Artificial intelligence is dramatically changing how we operate, including open-source projects that can’t keep up with the volume of pull requests submitted and the number of security vulnerabilities AI discovers and fixes. I’ve noticed some have already made dramatic changes. For instance, Raspberry Pi OS is now released daily to handle security issues, Home Assistant has decided to stop adding…",
       "points": null,
-      "score": 4.5917,
+      "score": 4.5883,
+      "tags": [
+        "tiny-ai"
+      ]
+    },
+    {
+      "id": "775f21289292",
+      "title": "GPT-4o mini lists at $0.15 input, but running a fine-tuned version costs twice the base rate.",
+      "url": "https://dev.to/technaom/gpt-4o-mini-lists-at-015-input-but-running-a-fine-tuned-version-costs-twice-the-base-rate-lgb",
+      "source_id": "dev-to-ai",
+      "source": "dev.to AI",
+      "topic": "ai",
+      "published": "2026-12-02T19:31:17Z",
+      "summary": "Fine-tuning is also being wound down, and new training jobs for eligible existing customers end January 6, 2027. Sourced from price tables and OpenAI's pricing details. The facts include no independent speed test for this model. What does a call cost? What does fine-tuning add? Is your fine-tuned model still supported? 📌 PRICE GPT-4o mini (OpenAI) Listed at $0.15 input and $0.6 output in the llmm…",
+      "points": null,
+      "score": 4.5878,
       "tags": [
         "tiny-ai"
       ]
@@ -367,7 +367,7 @@
       "published": "2026-12-02T17:21:17Z",
       "summary": "",
       "points": 35,
-      "score": 4.5555,
+      "score": 4.5516,
       "tags": []
     },
     {
@@ -380,7 +380,7 @@
       "published": "2026-12-02T04:33:51Z",
       "summary": "Next-generation 007 Q-Watch v2.0 powered by M5StickS3 (ESP32-S3, Color IPS, I2S Speaker/Mic, IR, Modular Hat & MicroSD)",
       "points": 1,
-      "score": 4.5342,
+      "score": 4.5312,
       "tags": [
         "tiny-ai"
       ]
@@ -395,7 +395,7 @@
       "published": "2026-12-02T05:00:00Z",
       "summary": "arXiv:2612.00604v1 Announce Type: new Abstract: Enterprise LLM agents complete requests by orchestrating across services that different teams own. Many of those requests repeat a similar workflow with different inputs, so an agent that continually learns from its past requests can complete tasks faster and more reliably. Meanwhile, service owners independently change the organizational rules gove…",
       "points": null,
-      "score": 4.506,
+      "score": 4.503,
       "tags": [
         "tiny-ai"
       ]
@@ -410,7 +410,7 @@
       "published": "2026-12-02T07:57:34Z",
       "summary": "After working on reverse-engineering the NPU on the Rockchip RK3576, Jiaxing Hu (Ga Hing Woo) has now brought up Windows 10/11 on Arm on the Rockchip RK3576 with open-source UEFI firmware (EDK2), GPU and NPU drivers, and a web interface to flash the UEFI firmware and installer app. The solution has been tested on three Rockchip RK3576 boards: LCKFB TaishanPi 3M, ArmSoM CM5-IO, and Radxa ROCK 4D.…",
       "points": null,
-      "score": 4.4943,
+      "score": 4.4911,
       "tags": [
         "tiny-ai"
       ]
@@ -425,7 +425,7 @@
       "published": "2026-12-02T18:07:08Z",
       "summary": "",
       "points": 22,
-      "score": 4.4281,
+      "score": 4.4242,
       "tags": []
     },
     {
@@ -438,7 +438,7 @@
       "published": "2026-12-02T09:00:27Z",
       "summary": "Classic game consoles once existed at a balance between performance and what the market could reasonably bear in terms of price point. They generally cost a fair whack, meaning you …read more",
       "points": null,
-      "score": 4.4268,
+      "score": 4.4235,
       "tags": [
         "tiny-ai"
       ]
@@ -453,7 +453,7 @@
       "published": "2026-12-02T18:22:32Z",
       "summary": "",
       "points": 20,
-      "score": 4.4061,
+      "score": 4.4022,
       "tags": []
     },
     {
@@ -466,7 +466,7 @@
       "published": "2026-12-02T17:00:57Z",
       "summary": "Maddie D. Reese has released shard on GitHub, a set of scripts that pool compute and memory across Macs and Windows PCs to run large language models locally. One machine coordinates the work and the others run as workers, and either operating system can take either role. shard starts the workers and hands their addresses […]",
       "points": null,
-      "score": 4.398,
+      "score": 4.3942,
       "tags": [
         "tiny-ai"
       ]
@@ -481,7 +481,7 @@
       "published": "2026-12-02T17:00:16Z",
       "summary": "In this guide, we’ll learn how to wire up a Mini Analog Joystick to the Adafruit Arcade Bonnet for Raspberry Pi. Most of the arcade buttons plug into the Arcade Bonnet with quick connect wires – Making it much easier to put together a retro arcade controller or cabinet. Check out the full guide in […]",
       "points": null,
-      "score": 4.3976,
+      "score": 4.3938,
       "tags": [
         "tiny-ai"
       ]
@@ -496,7 +496,7 @@
       "published": "2026-12-02T15:27:15Z",
       "summary": "In September of 2021, my father told me he was struggling to open PDFs. As part of his job, he had to view many PDFs with millions of vector paths that were generated by CAD software, and we could not find any PDF viewer that would render them at more than a few frames per second. I thought that if…",
       "points": 25,
-      "score": 4.3738,
+      "score": 4.3701,
       "tags": []
     },
     {
@@ -509,7 +509,7 @@
       "published": "2026-12-02T16:20:16Z",
       "summary": "Mengdu built a 5 GHz Home Assistant camera from a XIAO ESP32-C5 and a Seeed reTerminal D1001, written up on Hackster. The D1001 has a touchscreen and a camera in the top bezel. Its radio works on 5 GHz, so the video doesn’t share the crowded 2.4 GHz band. The C5 runs ESPHome and hands […]",
       "points": null,
-      "score": 4.3734,
+      "score": 4.3696,
       "tags": [
         "tiny-ai"
       ]
@@ -524,7 +524,7 @@
       "published": "2026-12-02T16:00:52Z",
       "summary": "3D Hangouts – WinAmp, HomeView and Holiday Lightbulbs https://youtube.com/live/HRPQxYz9DcM?feature=share This week @adafruit we’re back with updated projects and prototypes. Pedro shows off the latest features in the Metro ESP32-P4 HomeView project while Noe is sharing the WinAmp inspired music player. Checking out this week’s Timelapse Tuesday model of a holiday lightbulb. Metro EPS32-P4: https:…",
       "points": null,
-      "score": 4.3617,
+      "score": 4.358,
       "tags": [
         "tiny-ai"
       ]
@@ -539,7 +539,7 @@
       "published": "2026-12-02T15:52:44Z",
       "summary": "Microcontrôland is a fictional European country simulated on seven ESP32-S3 boards and built in Normandy, France. Its citizens, called Waïnas, vote, elect a president and sometimes revolt. One board is the gateway and the only one connected to the internet. It talks by radio to six regions that run their own simulations. The whole country […]",
       "points": null,
-      "score": 4.3569,
+      "score": 4.3532,
       "tags": [
         "tiny-ai"
       ]
@@ -554,7 +554,7 @@
       "published": "2026-12-02T06:00:59Z",
       "summary": "There are many ways to generate a square wave, and given the availability of phase-locked-loop-based clock generator chips, it’s easy enough to do so from a microcontroller. But the microcontroller …read more",
       "points": null,
-      "score": 4.3357,
+      "score": 4.3327,
       "tags": [
         "tiny-ai"
       ]
@@ -569,7 +569,7 @@
       "published": "2026-12-02T15:01:41Z",
       "summary": "Today we’re releasing the first public beta of Debian Linux for VENTUNO Q, our most powerful board to date. It’s the same Debian experience you’d expect – apt, systemd, etc. – running on the MPU side of the board. All the same features we proposed for the Arduino® UNO™ Q board, and more. VENTUNO Q […] The post Arduino® VENTUNO™ Q now runs Debian: the first beta is here appeared first on Arduino B…",
       "points": null,
-      "score": 4.3267,
+      "score": 4.3231,
       "tags": [
         "tiny-ai"
       ]
@@ -584,7 +584,7 @@
       "published": "2026-12-02T17:43:28Z",
       "summary": "Ottawa says nearly 125,000 files were breached from one of its web-based systems last week, prompting fresh precautions.",
       "points": null,
-      "score": 4.3241,
+      "score": 4.3202,
       "tags": [
         "tiny-ai"
       ]
@@ -599,7 +599,7 @@
       "published": "2026-12-02T14:29:13Z",
       "summary": "Steve of Big Mess o’ Wires is planning a full teardown and rebuild of the BMOW Floppy Emu. It’s a floppy drive emulator for vintage Macs, Apple II and Lisa machines. He expects a Floppy Emu II to arrive in 2027. The hardware is one reason. The ATMEGA microcontroller and Xilinx CPLD in the current […]",
       "points": null,
-      "score": 4.3078,
+      "score": 4.3042,
       "tags": [
         "tiny-ai"
       ]
@@ -614,7 +614,7 @@
       "published": "2026-12-02T18:45:29Z",
       "summary": "",
       "points": 14,
-      "score": 4.3036,
+      "score": 4.2997,
       "tags": []
     },
     {
@@ -627,7 +627,7 @@
       "published": "2026-11-29T12:16:49Z",
       "summary": "Edge-AI security patrol robot: STM32 patrol base, ESP32-CAM person detection and an ESP32 sound-event model. Three MCUs, two neural networks, zero cloud.",
       "points": 1,
-      "score": 4.274,
+      "score": 4.2731,
       "tags": [
         "tiny-ai"
       ]
@@ -642,23 +642,10 @@
       "published": "2026-12-02T13:04:29Z",
       "summary": "A guide to learning to program in C from the very first principles. The post New from Raspberry Pi Press: Learn to Code with C appeared first on Raspberry Pi .",
       "points": null,
-      "score": 4.2593,
+      "score": 4.2558,
       "tags": [
         "tiny-ai"
       ]
-    },
-    {
-      "id": "62f5c23f79d4",
-      "title": "OverTheWire War Games",
-      "url": "https://overthewire.org/wargames/",
-      "source_id": "hacker-news-api",
-      "source": "Hacker News (official API)",
-      "topic": "tech",
-      "published": "2026-12-02T18:23:48Z",
-      "summary": "",
-      "points": 11,
-      "score": 4.2125,
-      "tags": []
     },
     {
       "id": "a519f60a2170",
@@ -670,7 +657,20 @@
       "published": "2026-11-25T07:28:51Z",
       "summary": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
       "points": 4845,
-      "score": 4.2105,
+      "score": 4.2104,
+      "tags": []
+    },
+    {
+      "id": "62f5c23f79d4",
+      "title": "OverTheWire War Games",
+      "url": "https://overthewire.org/wargames/",
+      "source_id": "hacker-news-api",
+      "source": "Hacker News (official API)",
+      "topic": "tech",
+      "published": "2026-12-02T18:23:48Z",
+      "summary": "",
+      "points": 11,
+      "score": 4.2086,
       "tags": []
     },
     {
@@ -683,7 +683,7 @@
       "published": "2026-12-02T05:00:00Z",
       "summary": "arXiv:2612.00078v1 Announce Type: new Abstract: On-policy distillation (OPD) trains a student on its own samples with dense supervision from a teacher, but for multi-turn agents every update must interact with the environment. Prefix replay avoids this cost. It replays histories recorded by the teacher, lets the student generate output for the current turn only, and queries the teacher at each to…",
       "points": null,
-      "score": 4.206,
+      "score": 4.203,
       "tags": [
         "tiny-ai"
       ]
@@ -698,7 +698,7 @@
       "published": "2026-12-02T05:00:00Z",
       "summary": "arXiv:2612.00098v1 Announce Type: new Abstract: Consistent long video generation requires preserving entity identity while tracking evolving states. Existing planning-based methods typically predefine entity-state trajectories and visual references, which can diverge from the actual content of generated clips and continuing user inputs. We introduce EvoMA, an Evolving Entity Memory Agent that tre…",
       "points": null,
-      "score": 4.206,
+      "score": 4.203,
       "tags": [
         "tiny-ai"
       ]
@@ -713,7 +713,7 @@
       "published": "2026-12-02T05:00:00Z",
       "summary": "arXiv:2612.00260v1 Announce Type: new Abstract: Vision-Language Model agents can query geometric tools, yet a plausible tool response may describe the wrong object when the agent supplies an incorrect input. Reusing such a measurement can propagate the error through subsequent reasoning and memory. To address this problem, we introduce AuditMap, an auditing method that checks 3D measurement tool…",
       "points": null,
-      "score": 4.206,
+      "score": 4.203,
       "tags": [
         "tiny-ai"
       ]
@@ -728,7 +728,7 @@
       "published": "2026-12-02T05:00:00Z",
       "summary": "arXiv:2612.01783v1 Announce Type: new Abstract: Automated RTL optimization is conventionally verified by logical equivalence. The optimized design must reproduce the reference's cycle-by-cycle I/O behavior, which fixes the schedule and the memory access pattern. We relax the verification contract to the task level, where the only requirement is correctness of the output data for given input data,…",
       "points": null,
-      "score": 4.206,
+      "score": 4.203,
       "tags": [
         "tiny-ai"
       ]
@@ -743,7 +743,7 @@
       "published": "2026-12-02T13:41:42Z",
       "summary": "",
       "points": 18,
-      "score": 4.2034,
+      "score": 4.1999,
       "tags": []
     },
     {
@@ -756,7 +756,7 @@
       "published": "2026-12-02T16:17:02Z",
       "summary": "Gemini could soon work offline, build skills on its own, and reply in a chat bubble - GSMArena.com news GSMArena.com Google Gemini Could Soon Learn From Your Previous Chats to Create Personalised Skills Gadgets 360 Gemini could soon deliver responses through floating chat bubbles on Android Android Authority Google's Gemini AI may gain offline chat and image access NewsBytes Google may add offlin…",
       "points": null,
-      "score": 4.1714,
+      "score": 4.1677,
       "tags": [
         "tiny-ai"
       ]
@@ -771,7 +771,7 @@
       "published": "2026-12-02T00:00:00Z",
       "summary": "This ESP-IDF project controls an ESP32-C3 or ESP32-C6 watering system with short pump pulses. A one-shot timer and the task watchdog back up the control task. Persistent invalid readings, insufficient moisture rise after a cycle or an exhausted pump budget latch a fault. The article covers the wiring, control logic and host tests, with a checklist for hardware bring-up.",
       "points": null,
-      "score": 4.1678,
+      "score": 4.165,
       "tags": [
         "tiny-ai"
       ]
@@ -786,7 +786,7 @@
       "published": "2026-12-01T16:01:40Z",
       "summary": "Please state the location and include REMOTE for remote work, REMOTE (US) or similar if the country is restricted, and ONSITE when remote work is not an option. Please only post if you personally are part of the hiring company—no recruiting firms or job boards. One post per company. If it isn't a h…",
       "points": 96,
-      "score": 4.1625,
+      "score": 4.1602,
       "tags": []
     },
     {
@@ -799,7 +799,7 @@
       "published": "2026-12-02T17:49:36Z",
       "summary": "",
       "points": 10,
-      "score": 4.161,
+      "score": 4.1571,
       "tags": []
     },
     {
@@ -812,7 +812,7 @@
       "published": "2026-12-02T18:35:33Z",
       "summary": "Logistic Regression Explained: A Beginner's Guide to Classification By Data Science & Beyond ( @shreya2006 ) Discover how Logistic Regression predicts categories using probability and classification techniques. Introduction to Logistic Regression Logistic Regression is a supervised machine learning algorithm commonly used for classification. It estimates the probability that an input belongs to a…",
       "points": null,
-      "score": 4.1565,
+      "score": 4.1526,
       "tags": [
         "tiny-ai"
       ]
@@ -827,7 +827,7 @@
       "published": "2026-12-02T18:32:38Z",
       "summary": "OpenUncensored now serves HY4 Uncensored : Tencent's flagship Hy4, a 770 billion parameter model that reads text and images, with its refusals removed. 1M token context, OpenAI compatible, no account needed. Model ID: hy4-uncensored Price: $1.35 per million input tokens, $0.10 per million cached input tokens, $3.75 per million output tokens Context: 1,048,576 tokens (1M), with streaming and tool…",
       "points": null,
-      "score": 4.1547,
+      "score": 4.1508,
       "tags": [
         "tiny-ai"
       ]
@@ -842,7 +842,7 @@
       "published": "2026-12-01T14:17:01Z",
       "summary": "Setting up a remote monitoring and control project means choosing variables linking dashboard widgets, and deciding how to keep track of your device. Expanding an existing project might mean making the same change across dozens of sensors. In either case, you have a goal in mind – and a series of steps to get there. […] The post Build and manage IoT projects with AI using the Arduino Cloud MCP ap…",
       "points": null,
-      "score": 4.1344,
+      "score": 4.1321,
       "tags": [
         "tiny-ai"
       ]
@@ -857,7 +857,7 @@
       "published": "2026-12-02T17:07:53Z",
       "summary": "In October, I followed up on a local LLM test on KB finetune, a knowledge base fine tune. The question behind that one line on my timesheet is the question every serious AI team is asking right now: do we send our data to the cloud, or do we keep it at home and teach a smaller model to do the job? The cloud is easy. You call an API, you get a great answer, you pay per token. But easy has a price,…",
       "points": null,
-      "score": 4.1022,
+      "score": 4.0984,
       "tags": [
         "tiny-ai"
       ]
@@ -872,7 +872,7 @@
       "published": "2026-12-02T05:00:00Z",
       "summary": "arXiv:2612.01198v1 Announce Type: new Abstract: Medication information in psychiatric records, such as dose changes, reasons for change and side effects, is documented as free text. Fine-tuned language models can extract it, but expert or clinician annotation time and the cost of serving 27B-parameter models limit their use. We tested whether (1) training on expert-reviewed LLM pre-annotations ma…",
       "points": null,
-      "score": 4.006,
+      "score": 4.003,
       "tags": [
         "tiny-ai"
       ]
@@ -887,7 +887,7 @@
       "published": "2026-12-02T05:00:00Z",
       "summary": "arXiv:2612.00278v1 Announce Type: new Abstract: Miniature soft manipulators for confined medical procedures require compact actuation and reliable shape feedback. Here we present a miniature soft manipulator with six independently controlled actuation inputs that combines hybrid pneumatic-tendon actuation with fiber Bragg grating (FBG)-based shape sensing. The system is designed for potential app…",
       "points": null,
-      "score": 4.006,
+      "score": 4.003,
       "tags": [
         "tiny-ai"
       ]
@@ -902,7 +902,7 @@
       "published": "2026-12-02T05:00:00Z",
       "summary": "arXiv:2612.00757v1 Announce Type: new Abstract: Trajectory optimization can synthesize highly dynamic robot behaviors, but computing these trajectories under collision, contact, and input constraints can take seconds to minutes. Reducing solve times to milliseconds could enable robots to replan as their environment changes and would allow trajectory optimization to run inside control loops or lea…",
       "points": null,
-      "score": 4.006,
+      "score": 4.003,
       "tags": [
         "tiny-ai"
       ]
@@ -917,7 +917,7 @@
       "published": "2026-11-30T03:35:52Z",
       "summary": "Oobabooga Webui, Oobabooga Webui Windows, Oobabooga Webui, Oobabooga",
       "points": 475,
-      "score": 3.9238,
+      "score": 3.9227,
       "tags": []
     },
     {
@@ -930,7 +930,7 @@
       "published": "2026-12-02T05:00:00Z",
       "summary": "arXiv:2612.00114v1 Announce Type: new Abstract: Picking the best of several seeds is the simplest way to spend more compute on a text-to-image diffusion model, but also wasteful: every candidate is completed, then judged by an evaluator. Early-pruning methods still need a judge: a reward model on decoded previews, a trained probe, or subject tokens extracted by a language model. We show that the…",
       "points": null,
-      "score": 3.906,
+      "score": 3.903,
       "tags": [
         "tiny-ai"
       ]
@@ -945,7 +945,7 @@
       "published": "2026-11-28T08:12:54Z",
       "summary": "Home Assistant server as an Android app – no root. Turns an old phone or tablet into a smart home hub. Zigbee via a low-cost ESP32-C6, flashed straight from the app and linked over encrypted Bluetooth.",
       "points": 19,
-      "score": 3.8931,
+      "score": 3.8926,
       "tags": [
         "tiny-ai"
       ]
@@ -960,7 +960,7 @@
       "published": "2026-12-02T16:13:17Z",
       "summary": "Google's Sashiko project for agentic AI code review is most commonly associated with the Linux kernel for reviewing patches and proving to be of great assistance to upstream kernel developers. Its scope has been expanding though and with this week's Sashiko v0.9.6 release the open-source project now has first-class integration for LLVM/Clang and Binutils-GDB patch review workflows...",
       "points": null,
-      "score": 3.8692,
+      "score": 3.8654,
       "tags": []
     },
     {
@@ -973,7 +973,7 @@
       "published": "2026-11-25T00:00:00Z",
       "summary": "Espressif’s esp-webrtc-solution now connects to Agora SDRTN, Agora’s global software-defined real-time network, so ESP32-powered devices can exchange real-time audio and talk to voice AI agents powered by the Agora Conversational AI Engine. This article explains how the open-source integration works — from the WebRTC connection on the device to cascaded and voice-to-voice AI models in the cloud —…",
       "points": null,
-      "score": 3.8539,
+      "score": 3.8537,
       "tags": [
         "tiny-ai"
       ]
@@ -988,7 +988,7 @@
       "published": "2026-11-29T16:59:14Z",
       "summary": "Automatic dust extraction for a small workshop: 3D-printed servo blast gates, ESP32, Raspberry Pi hub, Shelly plugs",
       "points": 8,
-      "score": 3.8376,
+      "score": 3.8367,
       "tags": [
         "tiny-ai"
       ]
@@ -1003,7 +1003,7 @@
       "published": "2026-12-01T16:01:40Z",
       "summary": "Share your information if you are looking for work. Please use this format: Location: Remote: Willing to relocate: Technologies: Résumé/CV: Email: Please only post if you are personally looking for work. Agencies, recruiters, job boards, and so on, are off topic here. Readers: please only email the…",
       "points": 36,
-      "score": 3.8277,
+      "score": 3.8253,
       "tags": []
     },
     {
@@ -1016,7 +1016,7 @@
       "published": "2026-12-02T19:38:05Z",
       "summary": "If you want Claude Code off your laptop, give it a machine of its own and run it there. A Sandscale workspace is that machine: a persistent cloud computer with a disk that keeps the repository, the installed tools and the agent's session after the workspace stops. This is the short path. It is not the longer headless walkthrough , and it is not the MCP setup that leaves Claude Code on your laptop…",
       "points": null,
-      "score": 3.7962,
+      "score": 3.7922,
       "tags": []
     },
     {
@@ -1029,7 +1029,7 @@
       "published": "2026-11-30T03:42:48Z",
       "summary": "Applio Fp8, Applio Fp8 Windows, Applio Fp8, Applio",
       "points": 314,
-      "score": 3.7817,
+      "score": 3.7805,
       "tags": []
     },
     {
@@ -1042,7 +1042,7 @@
       "published": "2026-11-30T07:44:04Z",
       "summary": "Ldsr Portable, Ldsr Portable Windows, Ldsr Portable, LDSR",
       "points": 273,
-      "score": 3.7802,
+      "score": 3.7789,
       "tags": []
     },
     {
@@ -1055,7 +1055,7 @@
       "published": "2026-11-30T03:33:24Z",
       "summary": "Facefusion Fp8, Facefusion Fp8 Windows, Facefusion Fp8, FaceFusion",
       "points": 314,
-      "score": 3.7799,
+      "score": 3.7788,
       "tags": []
     },
     {
@@ -1068,7 +1068,7 @@
       "published": "2026-12-01T19:52:05Z",
       "summary": "Rouse is a bedside alarm clock. It’s built from a ready-made ESP32 touch display and a 3D-printed case. An updated version 2.0 is now out. The screen has four views: Clock, Radio, Weather and Carousel. It streams internet radio stations. An alarm can wake someone to a station. A built-in sound plays as backup. The […]",
       "points": null,
-      "score": 3.7632,
+      "score": 3.7606,
       "tags": [
         "tiny-ai"
       ]
@@ -1083,7 +1083,7 @@
       "published": "2026-12-02T15:59:23Z",
       "summary": "",
       "points": null,
-      "score": 3.7609,
+      "score": 3.7571,
       "tags": []
     },
     {
@@ -1096,7 +1096,7 @@
       "published": "2026-11-30T03:57:02Z",
       "summary": "T2I, T2I Windows x64 Portable, T2I Local AI WebUI FP8 CUDA Download, T2i Fp8",
       "points": 276,
-      "score": 3.7397,
+      "score": 3.7385,
       "tags": []
     },
     {
@@ -1109,7 +1109,7 @@
       "published": "2026-11-30T03:44:11Z",
       "summary": "Swarmui Cuda, Swarmui Cuda Windows, Swarmui Cuda, SwarmUI",
       "points": 259,
-      "score": 3.7153,
+      "score": 3.7141,
       "tags": []
     },
     {
@@ -1122,7 +1122,7 @@
       "published": "2026-11-30T03:32:44Z",
       "summary": "Fooocus Fp8, Fooocus Fp8 Windows, Fooocus Fp8, Fooocus",
       "points": 236,
-      "score": 3.6809,
+      "score": 3.6798,
       "tags": []
     },
     {
@@ -1135,7 +1135,7 @@
       "published": "2026-11-26T03:02:11Z",
       "summary": "Stick de autoequilibrio con rueda de reaccion: ESP32 y PIC18 (CCS), control por realimentacion de estado, LQR y punto fijo",
       "points": 16,
-      "score": 3.675,
+      "score": 3.6748,
       "tags": [
         "tiny-ai"
       ]
@@ -1150,22 +1150,7 @@
       "published": "2026-12-01T15:55:11Z",
       "summary": "Smoking is a bad habit and, if you manage to quit, it might also leave you with some useless stuff lying around – such as a cigarette rolling device. With an Arduino® board, a few buttons, and a joystick, you can turn anything into a USB gamepad or arcade controller. A self-taught electronics technician and […] The post Anything can become a USB gamepad, even an old cigarette rolling device appea…",
       "points": null,
-      "score": 3.6707,
-      "tags": [
-        "tiny-ai"
-      ]
-    },
-    {
-      "id": "f399f81299e3",
-      "title": "Building a Bluetooth ESL System with ESP32: From Device Association to PAwR Group Control",
-      "url": "https://developer.espressif.com/blog/2026/12/ble-esl-profile/",
-      "source_id": "espressif-developer",
-      "source": "Espressif developer",
-      "topic": "tiny",
-      "published": "2026-12-01T00:00:00Z",
-      "summary": "Explore the Bluetooth Electronic Shelf Label Profile and how Espressif’s ESP-IDF and ESP-IoT-Solution support ESL development. This article explains how an ESL system works and how to evaluate access point and tag examples on ESP32 development boards.",
-      "points": null,
-      "score": 3.6616,
+      "score": 3.6684,
       "tags": [
         "tiny-ai"
       ]
@@ -1180,8 +1165,23 @@
       "published": "2026-11-30T03:31:53Z",
       "summary": "Gpt4All, Gpt4All Windows, Gpt4All, GPT4All",
       "points": 223,
-      "score": 3.6612,
+      "score": 3.66,
       "tags": []
+    },
+    {
+      "id": "f399f81299e3",
+      "title": "Building a Bluetooth ESL System with ESP32: From Device Association to PAwR Group Control",
+      "url": "https://developer.espressif.com/blog/2026/12/ble-esl-profile/",
+      "source_id": "espressif-developer",
+      "source": "Espressif developer",
+      "topic": "tiny",
+      "published": "2026-12-01T00:00:00Z",
+      "summary": "Explore the Bluetooth Electronic Shelf Label Profile and how Espressif’s ESP-IDF and ESP-IoT-Solution support ESL development. This article explains how an ESL system works and how to evaluate access point and tag examples on ESP32 development boards.",
+      "points": null,
+      "score": 3.6599,
+      "tags": [
+        "tiny-ai"
+      ]
     },
     {
       "id": "9e3bfa1d736f",
@@ -1193,7 +1193,7 @@
       "published": "2026-12-01T15:27:26Z",
       "summary": "Business customers unable to pay online while telecom giant's payment portal is unavailable for unspecified reasons",
       "points": null,
-      "score": 3.6603,
+      "score": 3.658,
       "tags": [
         "tiny-ai"
       ]
@@ -1208,7 +1208,7 @@
       "published": "2026-12-02T17:55:37Z",
       "summary": "El Niño’s impacts were on full display in Southern California coastal cities this past November when a slow-moving pulse of high sea level called a Kelvin wave lifted waters by 12 to 16 inches (30 to 40 centimeters), increasing the likelihood of high-tide flooding. That Kelvin wave can be seen crawling up the coastline in […]",
       "points": null,
-      "score": 3.6316,
+      "score": 3.6277,
       "tags": []
     },
     {
@@ -1221,7 +1221,7 @@
       "published": "2026-12-01T14:02:00Z",
       "summary": "Standard desktop edition drops preinstalled browsers, offering Chromium or Firefox during first boot",
       "points": null,
-      "score": 3.6289,
+      "score": 3.6267,
       "tags": [
         "tiny-ai"
       ]
@@ -1236,7 +1236,7 @@
       "published": "2026-11-30T14:25:01Z",
       "summary": "Raspberry Pi used to issue new ISO release images every few months but due to the surge of security issues being reported across the open-source landscape due to AI/LLMs, the release images will now be updated on a daily basis. There will also be no web browser pre-seeded in the install images either to reduce the scope and footprint...",
       "points": null,
-      "score": 3.6165,
+      "score": 3.615,
       "tags": [
         "tiny-ai"
       ]
@@ -1251,7 +1251,7 @@
       "published": "2026-12-02T05:00:00Z",
       "summary": "arXiv:2612.00282v1 Announce Type: new Abstract: Frontier model APIs face a growing risk: black-box querying can turn outputs into supervision for downstream student models. We introduce FROST, a teacher-side antidistillation framework that formulates defended generation as a constrained free-energy minimization problem, Gibbs-reweighting the teacher distribution to suppress outputs with high down…",
       "points": null,
-      "score": 3.606,
+      "score": 3.603,
       "tags": [
         "tiny-ai"
       ]
@@ -1266,7 +1266,7 @@
       "published": "2026-12-02T05:00:00Z",
       "summary": "arXiv:2612.00445v1 Announce Type: new Abstract: On-device virtual assistants run dozens of lightweight text classifiers--spanning intent detection, topic routing, sentiment analysis, and spam filtering---and the standard engineering solution is to train, store, and maintain one separate neural model per task. In this paper, we show that a single vocabulary-free encoder of 1.1,MB can serve all of…",
       "points": null,
-      "score": 3.606,
+      "score": 3.603,
       "tags": [
         "tiny-ai"
       ]
@@ -1281,7 +1281,7 @@
       "published": "2026-12-02T05:00:00Z",
       "summary": "arXiv:2612.00577v1 Announce Type: new Abstract: On-policy self-distillation (OPSD) pairs training problems with privileged information to supervise a model's own rollouts. The learning value of each pair depends on the current model, making effective pairs difficult to curate. We introduce On-Policy Self-Evolution (OPSE), a zero-data method in which the model acts as a synthesizer, writing proble…",
       "points": null,
-      "score": 3.606,
+      "score": 3.603,
       "tags": [
         "tiny-ai"
       ]
@@ -1296,7 +1296,7 @@
       "published": "2026-12-02T05:00:00Z",
       "summary": "arXiv:2612.00679v1 Announce Type: new Abstract: Reading interfaces could adapt to whether users read for comprehension or seek specific information. Recent work combines fixation-level gaze with contextual text, requiring fixation-to-word alignment and a language encoder at inference. We instead use a word-aligned teacher only during training to supervise a GRU that receives thechronological fixa…",
       "points": null,
-      "score": 3.606,
+      "score": 3.603,
       "tags": [
         "tiny-ai"
       ]
@@ -1311,7 +1311,7 @@
       "published": "2026-12-02T05:00:00Z",
       "summary": "arXiv:2612.01176v1 Announce Type: new Abstract: This sentence which the unfortunate reader that we are tormenting is struggling to understand exemplifies a central puzzle in human language processing. Most, if not all, languages allow recursion, in the form of nested (center-embedded) clauses like those in the preceding sentence. Yet center-embedding quickly leads to severe processing difficulty.…",
       "points": null,
-      "score": 3.606,
+      "score": 3.603,
       "tags": [
         "tiny-ai"
       ]
@@ -1326,7 +1326,7 @@
       "published": "2026-12-02T05:00:00Z",
       "summary": "arXiv:2612.01391v1 Announce Type: new Abstract: With the rising demand for voice-activated devices in the internet of things (IoT), optimizing keyword spotting (KWS) for minimal latency, power, and hardware cost remains a critical challenge. This paper introduces EchoChat, an intelligent system-on-chip (SoC) featuring an ultra-low latency, low-power KWS accelerator tailored for real-time voice in…",
       "points": null,
-      "score": 3.606,
+      "score": 3.603,
       "tags": [
         "tiny-ai"
       ]
@@ -1341,7 +1341,7 @@
       "published": "2026-12-02T05:00:00Z",
       "summary": "arXiv:2612.01452v1 Announce Type: cross Abstract: Multiuser multiple-input multiple-output receivers must separate interfering streams with limited computation. Exact detection is intractable. Heuristic Ising detectors flip binary spins, but applying all parallel flip decisions can cause oscillations. Our delta-encoded Ising engine shares one Gram matrix across spin copies. Both policies test in…",
       "points": null,
-      "score": 3.606,
+      "score": 3.603,
       "tags": [
         "tiny-ai"
       ]
@@ -1356,7 +1356,7 @@
       "published": "2026-12-02T05:00:00Z",
       "summary": "arXiv:2609.02684v2 Announce Type: replace-cross Abstract: Structured pruning has long assumed access to training code, framework internals and gradient updates. Deployed models rarely offer any of them: they exist as frozen ONNX graphs. Given such a graph and a device to deploy it on, there is no straightforward way to find the variant that will run best on that hardware. Taksha closes that gap w…",
       "points": null,
-      "score": 3.606,
+      "score": 3.603,
       "tags": [
         "tiny-ai"
       ]
@@ -1371,7 +1371,7 @@
       "published": "2026-12-02T17:04:56Z",
       "summary": "American Geophysical Union (AGU) 2026 Monday, December 7 11:45 AMOpening Plenary: From Earth to Space: NASA Science & Roman Telescope First Look ObservationsNASA Administrator Jared Issacman [NASA HQ]158 – South MC12:15 PMMeeting Next-Generation Landsat Science Needs: The Sustainable Land Imaging (SLI) Commercial Transition InitiativeNina Pahlevan [NASAS HQ] Christopher Neigh [GSFC]2007 – West MC…",
       "points": null,
-      "score": 3.6004,
+      "score": 3.5966,
       "tags": []
     },
     {
@@ -1384,7 +1384,7 @@
       "published": "2026-12-02T16:30:50Z",
       "summary": "When [Dmytro Artemiev] needed a place to consolidate storage he took a route that many a Hackaday reader knows well, and decided to build his own. After all, how hard …read more",
       "points": null,
-      "score": 3.5797,
+      "score": 3.576,
       "tags": []
     },
     {
@@ -1397,7 +1397,7 @@
       "published": "2026-11-26T01:35:00Z",
       "summary": "Zigbee troubleshooting from your own ESP32 sniffers: Home Assistant add-on and firmware",
       "points": 11,
-      "score": 3.5515,
+      "score": 3.5513,
       "tags": [
         "tiny-ai"
       ]
@@ -1412,7 +1412,7 @@
       "published": "2026-11-26T01:35:09Z",
       "summary": "ESP32-P4 PoE bridge firmware: up to four USB radio sticks (Zigbee, Thread, Z-Wave) on the network as TCP ports, with a dashboard and stick flashing",
       "points": 11,
-      "score": 3.5515,
+      "score": 3.5513,
       "tags": [
         "tiny-ai"
       ]
@@ -1427,7 +1427,7 @@
       "published": "2026-11-30T16:14:28Z",
       "summary": "Embedded AI camera with on-device person detection and audio/video recording",
       "points": 0,
-      "score": 3.5421,
+      "score": 3.5406,
       "tags": [
         "tiny-ai"
       ]
@@ -1442,7 +1442,7 @@
       "published": "2026-11-29T18:47:38Z",
       "summary": "ESP32-S3 elevator predictive-maintenance monitor with on-device DSP, TinyML fault and sound classifiers, and a built-in web dashboard",
       "points": 1,
-      "score": 3.5318,
+      "score": 3.5309,
       "tags": [
         "tiny-ai"
       ]
@@ -1457,7 +1457,7 @@
       "published": "2026-12-02T17:41:32Z",
       "summary": "On December 1, 2026, the Allen Institute for AI (Ai2) released DR Tulu 2 — a deep-research agent with just 4 billion parameters that, on Ai2's own benchmarks, beats the strongest open deep-research agents available and comes within a point of a model nearly 100 times its size. The interesting part isn't the leaderboard position. It's how the model was trained: almost entirely inside simulated sea…",
       "points": null,
-      "score": 3.5229,
+      "score": 3.519,
       "tags": []
     },
     {
@@ -1470,7 +1470,7 @@
       "published": "2026-12-02T17:34:45Z",
       "summary": "Borderlands 3 players helped train AI agents to make sense of bacterial DNA sequences",
       "points": null,
-      "score": 3.5187,
+      "score": 3.5149,
       "tags": []
     },
     {
@@ -1483,7 +1483,7 @@
       "published": "2026-12-02T05:00:00Z",
       "summary": "arXiv:2612.00254v1 Announce Type: new Abstract: Defenses against jailbreak and prompt injection attacks on large language models are compared by their attack success rates, which mean little if the paper does not say how they were measured. To see how they are evaluated, we coded three groups of papers from one search of arXiv and Scopus: all arXiv papers with 100 or more citations, and random sa…",
       "points": null,
-      "score": 3.506,
+      "score": 3.503,
       "tags": [
         "ai-security"
       ]
@@ -1498,7 +1498,7 @@
       "published": "2026-12-02T17:02:00Z",
       "summary": "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\"",
       "points": null,
-      "score": 3.4986,
+      "score": 3.4948,
       "tags": []
     },
     {
@@ -1511,7 +1511,7 @@
       "published": "2026-11-30T11:16:32Z",
       "summary": "",
       "points": null,
-      "score": 3.4744,
+      "score": 3.4731,
       "tags": [
         "tiny-ai"
       ]
@@ -1526,20 +1526,7 @@
       "published": "2026-12-01T15:00:00Z",
       "summary": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s workloads are far more ambiguous and probabilistic in nature. Agentic AI, advanced robotics, and molecular simulations, for instance, are inherently…",
       "points": null,
-      "score": 3.4501,
-      "tags": []
-    },
-    {
-      "id": "7d0677207437",
-      "title": "Atelier Social MCP",
-      "url": "https://www.producthunt.com/products/atelier-social-mcp",
-      "source_id": "product-hunt",
-      "source": "Product Hunt",
-      "topic": "build",
-      "published": "2026-12-01T23:03:56Z",
-      "summary": "Let your AI agent run your social media Discussion | Link",
-      "points": null,
-      "score": 3.4434,
+      "score": 3.4478,
       "tags": []
     },
     {
@@ -1552,10 +1539,23 @@
       "published": "2026-11-30T00:00:23Z",
       "summary": "The pico6502 is a Raspberry Pi RP2350B and ESP32-S3-based emulator board that plugs directly into a 40-pin CPU socket of vintage computers like the BBC Micro and Apple I and emulates the original 6502 DIP-40 processor. The RP2350B uses its PIO state machines to replicate the timing and behavior of the original processor’s bus signals, while the ESP32-S3 handles networking, storage, and web-based…",
       "points": null,
-      "score": 3.4429,
+      "score": 3.4418,
       "tags": [
         "tiny-ai"
       ]
+    },
+    {
+      "id": "7d0677207437",
+      "title": "Atelier Social MCP",
+      "url": "https://www.producthunt.com/products/atelier-social-mcp",
+      "source_id": "product-hunt",
+      "source": "Product Hunt",
+      "topic": "build",
+      "published": "2026-12-01T23:03:56Z",
+      "summary": "Let your AI agent run your social media Discussion | Link",
+      "points": null,
+      "score": 3.4407,
+      "tags": []
     },
     {
       "id": "a9f8e1eaa2fd",
@@ -1567,7 +1567,7 @@
       "published": "2026-11-24T09:19:18Z",
       "summary": "Graphics, audio, input and terminal library for ESP32, as a native ESP-IDF component: VGA and PAL/NTSC composite output, PS/2 keyboard and mouse, sound engine and synthesizer, GUI, sprite/game engine, ANSI/VT terminal and CPU emulators (8080, Z80, 6502, 8086).",
       "points": 9,
-      "score": 3.4406,
+      "score": 3.4405,
       "tags": [
         "tiny-ai"
       ]
@@ -1582,7 +1582,7 @@
       "published": "2026-12-02T14:35:00Z",
       "summary": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots",
       "points": null,
-      "score": 3.4111,
+      "score": 3.4075,
       "tags": []
     },
     {
@@ -1595,7 +1595,7 @@
       "published": "2026-12-02T19:29:16Z",
       "summary": "The cyberattack targeting Perplexity was carried out using an open-source harness called Cairn, similar to the widely used Artex hacking tool.",
       "points": null,
-      "score": 3.3905,
+      "score": 3.3865,
       "tags": []
     },
     {
@@ -1608,7 +1608,7 @@
       "published": "2026-12-02T19:25:07Z",
       "summary": "On Dec. 2, 1995, NASA launched the Solar and Heliospheric Observatory, also known as SOHO, on an ongoing mission to study the sun. Here's why it still matters.",
       "points": null,
-      "score": 3.3879,
+      "score": 3.3839,
       "tags": []
     },
     {
@@ -1621,7 +1621,7 @@
       "published": "2026-12-02T19:11:35Z",
       "summary": "Just released was Lemonade 2026.49 as the newest version of this AMD-backed, open-source local AI server. Making Lemonade 2026.49 very interesting is that it now offers an experimental back-end for HRX Loom to provide much better performance on the latest RDNA4 GPUs as well as the likes of Strix/Gorgon Halo...",
       "points": null,
-      "score": 3.3792,
+      "score": 3.3753,
       "tags": []
     },
     {
@@ -1634,7 +1634,7 @@
       "published": "2026-12-01T06:21:51Z",
       "summary": "The Canadian government said it had detected unauthorized activity in its networks apparently involving artificial intelligence tools, warning that some public websites and services may go offline.",
       "points": null,
-      "score": 3.374,
+      "score": 3.372,
       "tags": [
         "tiny-ai"
       ]
@@ -1649,7 +1649,7 @@
       "published": "2026-12-01T20:00:48Z",
       "summary": "Scientists at NASA have created BridgeRNA, an open-source machine learning model trained on biological data, opening the door for studies that could improve health outcomes in space and on Earth.",
       "points": null,
-      "score": 3.3667,
+      "score": 3.3642,
       "tags": []
     },
     {
@@ -1662,7 +1662,7 @@
       "published": "2026-12-01T00:00:08Z",
       "summary": "Geniatech APC3588-V2 is a Rockchip RK3588-powered “Edge AI computing box” also equipped with a Rockchip RK1828 accelerator card, delivering up to 20 TOPS of AI computing power for LLM workloads. The embedded system ships with up to 32GB DDR and 256GB eMMC flash, and offers two HDMI 2.1 outputs, one HDMI input (if the RK1828 is not populated), dual GbE, WiFI 6 and Bluetooth 5.4, optional 4G LTE/5G…",
       "points": null,
-      "score": 3.3617,
+      "score": 3.3599,
       "tags": [
         "tiny-ai"
       ]
@@ -1677,7 +1677,7 @@
       "published": "2026-12-02T13:00:00Z",
       "summary": "Ora, valued at $435M just six months after its founding, is working with Google, Anthropic and OpenAI on AI agent research.",
       "points": null,
-      "score": 3.3568,
+      "score": 3.3533,
       "tags": []
     },
     {
@@ -1690,7 +1690,7 @@
       "published": "2026-11-30T00:00:00Z",
       "summary": "Schematik is a web app that plans parts, pins, wiring and firmware from a plain-language description. This article follows one project built in Schematik on the Waveshare ESP32-C6-Touch-LCD-1.47. It shows how pins are chosen against the chip’s strapping, USB and ADC constraints, how the Arduino firmware is compiled, how it runs in a browser simulator, and how it is flashed to the real board from…",
       "points": null,
-      "score": 3.3428,
+      "score": 3.3417,
       "tags": [
         "tiny-ai"
       ]
@@ -1699,109 +1699,113 @@
   "ideas": [
     {
       "title": "Quantum Agent for Fast Algorithm Discovery",
-      "pitch": "A small AI agent that uses reinforcement learning to find faster quantum algorithms, leveraging neural recordings from organoids as input. It's a tiny-AI project with a focus on hardware efficiency.",
+      "pitch": "A simple agent-based system to find faster quantum algorithms using formal verification and AI, built with Python and GPU acceleration.",
       "difficulty": 3,
       "stack": [
         "python",
-        "Godot",
-        "TensorFlow"
-      ],
-      "first_step": "Train a simple reinforcement learning agent using the biosignal data from the GitHub repo, and test its ability to find patterns in quantum algorithms.",
-      "hardware": "none",
-      "tags": [
-        "quantum",
-        "reinforcement learning",
-        "tiny-AI"
-      ],
-      "evidence": [
-        "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/"
-      ],
-      "generated_by": "llm"
-    },
-    {
-      "title": "ESP32-S3 Robot with Real-Time Control",
-      "pitch": "A robot built for a single microcontroller that uses 200Hz closed-loop control and modified servos. It's a tiny-AI project with a focus on low-power hardware.",
-      "difficulty": 2,
-      "stack": [
-        "python",
-        "Arduino",
-        "Godot"
-      ],
-      "first_step": "Write a simple control loop for the robot using Python and Godot, and test it with real-time data from the ESP32-S3.",
-      "hardware": "esp32",
-      "tags": [
-        "robotics",
-        "tiny-AI",
-        "edge"
-      ],
-      "evidence": [
-        "https://www.cnx-software.com/2026/12/02/tny-360-an-esp32-s3-quadruped-robot-with-200hz-closed-loop-control-and-modified-mg996r-servos/",
-        "https://praveenperera.com/blog/tla-model-checking-4600x-faster-on-a-gpu/"
-      ],
-      "generated_by": "llm"
-    },
-    {
-      "title": "Post-Quantum Cryptography Agent",
-      "pitch": "An agent that uses formal verification to find faster quantum algorithms, leveraging AI to optimize cryptographic protocols. It's a tiny-AI project with a focus on hardware efficiency.",
-      "difficulty": 4,
-      "stack": [
-        "python",
         "TensorFlow",
-        "formal verification"
+        "CUDA"
       ],
-      "first_step": "Implement a simple formal verification system that can analyze quantum algorithms and identify potential optimizations.",
-      "hardware": "none",
+      "first_step": "Implement a basic agent framework using PyTorch for formal verification and test simple quantum algorithms.",
+      "hardware": "gpu",
       "tags": [
         "quantum",
-        "formal verification",
-        "tiny-AI"
+        "AI",
+        "formal verification"
       ],
       "evidence": [
         "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+        "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880"
+      ],
+      "generated_by": "llm"
+    },
+    {
+      "title": "TinyAI BioSignal Bot",
+      "pitch": "A small, self-contained AI bot that uses biosignal data from neural recordings to simulate reinforcement learning in a game, built on ESP32.",
+      "difficulty": 2,
+      "stack": [
+        "python",
+        "ESP32",
+        "Godot"
+      ],
+      "first_step": "Write a simple AI bot that reads biosignal data from a file and controls a game character in Godot.",
+      "hardware": "esp32",
+      "tags": [
+        "tiny-ai",
+        "reinforcement learning",
+        "embedded"
+      ],
+      "evidence": [
+        "https://github.com/brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
         "https://github.com/enwove/flyx"
       ],
       "generated_by": "llm"
     },
     {
-      "title": "Subminute CI for Fast Development",
-      "pitch": "A continuous integration tool that allows for fast development cycles, using the Subminute CI service. It's a tiny-AI project with a focus on automated testing.",
-      "difficulty": 1,
+      "title": "Formal Verification Agent for Quantum Algorithms",
+      "pitch": "A Python-based agent that uses formal verification to find optimal quantum algorithms, with support for GPU and simple AI logic.",
+      "difficulty": 4,
       "stack": [
         "python",
-        "GitHub Actions"
+        "TensorFlow",
+        "CUDA"
       ],
-      "first_step": "Set up a simple CI/CD pipeline using GitHub Actions and test it with a small project to prove its functionality.",
-      "hardware": "none",
+      "first_step": "Implement a basic agent that uses formal verification to test and optimize quantum algorithms.",
+      "hardware": "gpu",
       "tags": [
-        "CI/CD",
-        "tiny-AI",
-        "automated testing"
+        "quantum",
+        "formal verification",
+        "AI"
       ],
       "evidence": [
-        "https://engineering.moab.com/posts/subminute-ci/",
-        "https://dev.to/technaom/gpt-4o-mini-lists-at-015-input-but-running-a-fine-tuned-version-costs-twice-the-base-rate-lgb"
+        "https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this",
+        "https://praveenperera.com/blog/tla-model-checking-4600x-faster-on-a-gpu/"
       ],
       "generated_by": "llm"
     },
     {
-      "title": "LLM Inference Engine for Small Devices",
-      "pitch": "A lightweight LLM inference engine built for small devices with native long context, speculative decoding, and a web dashboard. It's a tiny-AI project with a focus on low-resource hardware.",
-      "difficulty": 4,
+      "title": "AI for Open-Source Project Management",
+      "pitch": "An AI system that helps manage open-source projects by analyzing code submission volumes and security risks, built with Python and Raspberry Pi.",
+      "difficulty": 2,
       "stack": [
         "python",
-        "GGUF",
-        "web dashboard"
+        "Raspberry Pi",
+        "Flask"
       ],
-      "first_step": "Build a simple LLM inference engine using the FlyX engine, and test it on a small device like the Raspberry Pi or ESP32.",
+      "first_step": "Create a simple AI model that classifies code submissions as secure or risky and displays results on a web dashboard.",
       "hardware": "raspberry-pi",
       "tags": [
-        "LLM",
-        "tiny-AI",
-        "edge"
+        "open-source",
+        "AI",
+        "security",
+        "tiny-ai"
+      ],
+      "evidence": [
+        "https://www.cnx-software.com/2026/12/02/ai-changes-the-way-open-source-projects-operate-due-to-security-and-high-submission-volumes/",
+        "https://blog.adafruit.com/2026/12/02/an-arcade-cabinet-that-reads-concrete-cartridges-over-nfc/"
+      ],
+      "generated_by": "llm"
+    },
+    {
+      "title": "Neural Rendering for Real-Time Game Development",
+      "pitch": "A lightweight AI system that generates real-time neural rendering for game environments, built on ESP32 and Godot.",
+      "difficulty": 1,
+      "stack": [
+        "python",
+        "ESP32",
+        "Godot"
+      ],
+      "first_step": "Create a simple neural rendering system that generates basic shapes and textures for a game.",
+      "hardware": "esp32",
+      "tags": [
+        "game",
+        "AI",
+        "neural rendering",
+        "tiny-ai"
       ],
       "evidence": [
         "https://github.com/enwove/flyx",
-        "https://dev.to/technaom/gpt-4o-mini-lists-at-015-input-but-running-a-fine-tuned-version-costs-twice-the-base-rate-lgb"
+        "https://blog.adafruit.com/2026/12/02/an-arcade-cabinet-that-reads-concrete-cartridges-over-nfc/"
       ],
       "generated_by": "llm"
     }
@@ -1813,7 +1817,7 @@
       "ok": true,
       "items": 30,
       "error": "",
-      "ms": 62567
+      "ms": 4069
     },
     {
       "source_id": "arxiv-cs-ai",
@@ -1821,7 +1825,7 @@
       "ok": true,
       "items": 30,
       "error": "",
-      "ms": 37707
+      "ms": 5604
     },
     {
       "source_id": "arxiv-cs-cl",
@@ -1829,7 +1833,7 @@
       "ok": true,
       "items": 30,
       "error": "",
-      "ms": 41784
+      "ms": 1902
     },
     {
       "source_id": "arxiv-cs-cv",
@@ -1837,7 +1841,7 @@
       "ok": true,
       "items": 30,
       "error": "",
-      "ms": 37171
+      "ms": 4370
     },
     {
       "source_id": "arxiv-cs-ar",
@@ -1845,7 +1849,7 @@
       "ok": true,
       "items": 14,
       "error": "",
-      "ms": 3837
+      "ms": 276
     },
     {
       "source_id": "arxiv-cs-ro",
@@ -1853,7 +1857,7 @@
       "ok": true,
       "items": 30,
       "error": "",
-      "ms": 35336
+      "ms": 1747
     },
     {
       "source_id": "hugging-face-blog",
@@ -1861,7 +1865,7 @@
       "ok": true,
       "items": 30,
       "error": "",
-      "ms": 2117
+      "ms": 3417
     },
     {
       "source_id": "openai-news",
@@ -1869,7 +1873,7 @@
       "ok": true,
       "items": 30,
       "error": "",
-      "ms": 1970
+      "ms": 6940
     },
     {
       "source_id": "google-ai-blog",
@@ -1877,7 +1881,7 @@
       "ok": true,
       "items": 20,
       "error": "",
-      "ms": 1949
+      "ms": 628
     },
     {
       "source_id": "google-deepmind",
@@ -1885,7 +1889,7 @@
       "ok": true,
       "items": 30,
       "error": "",
-      "ms": 1845
+      "ms": 527
     },
     {
       "source_id": "nvidia-blog",
@@ -1893,7 +1897,7 @@
       "ok": true,
       "items": 18,
       "error": "",
-      "ms": 2929
+      "ms": 3214
     },
     {
       "source_id": "mit-news-ai",
@@ -1901,7 +1905,7 @@
       "ok": true,
       "items": 30,
       "error": "",
-      "ms": 7793
+      "ms": 3291
     },
     {
       "source_id": "bair-blog",
@@ -1909,7 +1913,7 @@
       "ok": true,
       "items": 10,
       "error": "",
-      "ms": 6216
+      "ms": 3043
     },
     {
       "source_id": "the-gradient",
@@ -1917,7 +1921,7 @@
       "ok": true,
       "items": 15,
       "error": "",
-      "ms": 3191
+      "ms": 2251
     },
     {
       "source_id": "import-ai",
@@ -1925,7 +1929,7 @@
       "ok": false,
       "items": 0,
       "error": "FetchError: HTTP 403",
-      "ms": 351
+      "ms": 1001
     },
     {
       "source_id": "simon-willison",
@@ -1933,7 +1937,7 @@
       "ok": true,
       "items": 30,
       "error": "",
-      "ms": 453
+      "ms": 929
     },
     {
       "source_id": "lilian-weng",
@@ -1941,7 +1945,7 @@
       "ok": true,
       "items": 30,
       "error": "",
-      "ms": 683
+      "ms": 995
     },
     {
       "source_id": "ahead-of-ai",
@@ -1949,7 +1953,7 @@
       "ok": true,
       "items": 20,
       "error": "",
-      "ms": 2033
+      "ms": 5990
     },
     {
       "source_id": "dev-to-ai",
@@ -1957,7 +1961,7 @@
       "ok": true,
       "items": 12,
       "error": "",
-      "ms": 1927
+      "ms": 573
     },
     {
       "source_id": "dev-to-machine-learning",
@@ -1965,7 +1969,7 @@
       "ok": true,
       "items": 12,
       "error": "",
-      "ms": 1035
+      "ms": 787
     },
     {
       "source_id": "hackaday",
@@ -1973,7 +1977,7 @@
       "ok": true,
       "items": 7,
       "error": "",
-      "ms": 1216
+      "ms": 476
     },
     {
       "source_id": "arduino-blog",
@@ -1981,7 +1985,7 @@
       "ok": true,
       "items": 10,
       "error": "",
-      "ms": 814
+      "ms": 638
     },
     {
       "source_id": "raspberry-pi-news",
@@ -1989,7 +1993,7 @@
       "ok": true,
       "items": 10,
       "error": "",
-      "ms": 1795
+      "ms": 1196
     },
     {
       "source_id": "adafruit-blog",
@@ -1997,7 +2001,7 @@
       "ok": true,
       "items": 30,
       "error": "",
-      "ms": 2823
+      "ms": 1280
     },
     {
       "source_id": "cnx-software",
@@ -2005,7 +2009,7 @@
       "ok": true,
       "items": 30,
       "error": "",
-      "ms": 985
+      "ms": 856
     },
     {
       "source_id": "espressif-developer",
@@ -2013,7 +2017,7 @@
       "ok": true,
       "items": 30,
       "error": "",
-      "ms": 1091
+      "ms": 1851
     },
     {
       "source_id": "lobsters-hardware",
@@ -2021,7 +2025,7 @@
       "ok": true,
       "items": 25,
       "error": "",
-      "ms": 1964
+      "ms": 529
     },
     {
       "source_id": "nasa-news",
@@ -2029,7 +2033,7 @@
       "ok": true,
       "items": 10,
       "error": "",
-      "ms": 1740
+      "ms": 2430
     },
     {
       "source_id": "nasa-releases",
@@ -2037,7 +2041,7 @@
       "ok": true,
       "items": 10,
       "error": "",
-      "ms": 1363
+      "ms": 1609
     },
     {
       "source_id": "spacenews",
@@ -2045,7 +2049,7 @@
       "ok": false,
       "items": 0,
       "error": "FetchError: HTTP 403",
-      "ms": 1000
+      "ms": 1120
     },
     {
       "source_id": "space-com",
@@ -2053,7 +2057,7 @@
       "ok": true,
       "items": 30,
       "error": "",
-      "ms": 4063
+      "ms": 3791
     },
     {
       "source_id": "universe-today",
@@ -2061,7 +2065,7 @@
       "ok": true,
       "items": 20,
       "error": "",
-      "ms": 1062
+      "ms": 366
     },
     {
       "source_id": "lobsters",
@@ -2069,7 +2073,7 @@
       "ok": true,
       "items": 25,
       "error": "",
-      "ms": 370
+      "ms": 269
     },
     {
       "source_id": "lobsters-ai",
@@ -2077,7 +2081,7 @@
       "ok": true,
       "items": 25,
       "error": "",
-      "ms": 2029
+      "ms": 329
     },
     {
       "source_id": "the-register",
@@ -2085,7 +2089,7 @@
       "ok": true,
       "items": 30,
       "error": "",
-      "ms": 3882
+      "ms": 1490
     },
     {
       "source_id": "ars-technica",
@@ -2093,7 +2097,7 @@
       "ok": true,
       "items": 20,
       "error": "",
-      "ms": 1945
+      "ms": 686
     },
     {
       "source_id": "the-verge",
@@ -2101,7 +2105,7 @@
       "ok": true,
       "items": 10,
       "error": "",
-      "ms": 1145
+      "ms": 533
     },
     {
       "source_id": "techcrunch",
@@ -2109,7 +2113,7 @@
       "ok": true,
       "items": 20,
       "error": "",
-      "ms": 546
+      "ms": 185
     },
     {
       "source_id": "wired",
@@ -2117,7 +2121,7 @@
       "ok": true,
       "items": 30,
       "error": "",
-      "ms": 698
+      "ms": 882
     },
     {
       "source_id": "ieee-spectrum",
@@ -2125,7 +2129,7 @@
       "ok": true,
       "items": 30,
       "error": "",
-      "ms": 3999
+      "ms": 1908
     },
     {
       "source_id": "mit-technology-review",
@@ -2133,7 +2137,7 @@
       "ok": true,
       "items": 10,
       "error": "",
-      "ms": 1387
+      "ms": 610
     },
     {
       "source_id": "phoronix",
@@ -2141,7 +2145,7 @@
       "ok": true,
       "items": 30,
       "error": "",
-      "ms": 764
+      "ms": 284
     },
     {
       "source_id": "hacker-news-front-page",
@@ -2149,7 +2153,7 @@
       "ok": true,
       "items": 7,
       "error": "",
-      "ms": 5526
+      "ms": 407
     },
     {
       "source_id": "google-news-tech",
@@ -2157,7 +2161,7 @@
       "ok": true,
       "items": 30,
       "error": "",
-      "ms": 1964
+      "ms": 1319
     },
     {
       "source_id": "google-news-science",
@@ -2165,7 +2169,7 @@
       "ok": true,
       "items": 30,
       "error": "",
-      "ms": 1195
+      "ms": 933
     },
     {
       "source_id": "google-news-world",
@@ -2173,7 +2177,7 @@
       "ok": true,
       "items": 30,
       "error": "",
-      "ms": 1900
+      "ms": 1578
     },
     {
       "source_id": "bbc-technology",
@@ -2181,7 +2185,7 @@
       "ok": true,
       "items": 21,
       "error": "",
-      "ms": 4027
+      "ms": 306
     },
     {
       "source_id": "bbc-science",
@@ -2189,7 +2193,7 @@
       "ok": true,
       "items": 30,
       "error": "",
-      "ms": 1258
+      "ms": 547
     },
     {
       "source_id": "bbc-world",
@@ -2197,7 +2201,7 @@
       "ok": true,
       "items": 28,
       "error": "",
-      "ms": 452
+      "ms": 133
     },
     {
       "source_id": "npr-technology",
@@ -2205,7 +2209,7 @@
       "ok": true,
       "items": 10,
       "error": "",
-      "ms": 1470
+      "ms": 348
     },
     {
       "source_id": "guardian-technology",
@@ -2213,7 +2217,7 @@
       "ok": true,
       "items": 30,
       "error": "",
-      "ms": 1341
+      "ms": 887
     },
     {
       "source_id": "product-hunt",
@@ -2221,7 +2225,7 @@
       "ok": true,
       "items": 30,
       "error": "",
-      "ms": 842
+      "ms": 740
     },
     {
       "source_id": "hacker-news-api",
@@ -2229,7 +2233,7 @@
       "ok": true,
       "items": 29,
       "error": "",
-      "ms": 4522
+      "ms": 986
     },
     {
       "source_id": "spaceflight-news",
@@ -2237,7 +2241,7 @@
       "ok": true,
       "items": 30,
       "error": "",
-      "ms": 1749
+      "ms": 63
     },
     {
       "source_id": "github-new-llm-repos",
@@ -2245,7 +2249,7 @@
       "ok": true,
       "items": 15,
       "error": "",
-      "ms": 1463
+      "ms": 190
     },
     {
       "source_id": "github-new-tinyml-repos",
@@ -2253,7 +2257,7 @@
       "ok": true,
       "items": 15,
       "error": "",
-      "ms": 1591
+      "ms": 308
     },
     {
       "source_id": "github-new-esp32-repos",
@@ -2261,7 +2265,7 @@
       "ok": true,
       "items": 15,
       "error": "",
-      "ms": 1110
+      "ms": 156
     }
   ]
 }

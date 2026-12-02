@@ -27,3 +27,6 @@ web/next-env.d.ts
 # local scratch
 scratch/
 *.log
+
+# pipeline cache
+.cache/

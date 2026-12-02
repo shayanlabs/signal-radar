@@ -25,8 +25,16 @@ _"run a language model on an $8 chip"_ madness.
 ---
 
 > [!NOTE]
-> 🚧 **Early development.** This repository was just created. Everything marked ✅ exists today,
-> everything marked ⬜ is planned. The README never promises more than the code does.
+> 🚧 **v0.1: working, still young.** Everything marked ✅ exists and is tested today, everything marked ⬜ is
+> planned. The README never promises more than the code does. Idea quality depends on the model you run:
+> the default is small and local, so ideas are plain until you point it at a bigger one
+> ([how](docs/DEPLOY.md#3-pick-a-better-model-optional)).
+
+<div align="center">
+
+![Signal Radar home page](docs/images/home.jpg)
+
+</div>
 
 ## ✨ Why this exists
 
@@ -82,17 +90,58 @@ flowchart LR
 
 ## 🗂️ Sources
 
-Signal Radar aims for **50+ sources across six topics**. A source only goes live after the
-`check-sources` command confirms it answers and its terms allow this use.
+**57 sources across six topics** (checked on 3 Dec 2026: 55 answered in the first full run). A source goes live
+only after `signal-radar check-sources` confirms it answers. See [`pipeline/sources.yaml`](pipeline/sources.yaml).
 
-| Topic | Examples (planned, not yet verified) |
+| Topic | Examples |
 |---|---|
-| 🤖 AI and ML | arXiv cs.LG and cs.AI, Hugging Face blog, Hacker News |
-| 🔬 Tiny and edge AI | Hackster, Hackaday, ESP32 and embedded communities |
-| 🚀 Space | Spaceflight News, NASA feeds |
-| 💻 Tech | Hacker News, Lobsters, The Register |
-| 🌍 World | Google News RSS, Wikipedia Current Events, GDELT |
-| 🛠️ Builders | GitHub search for fast-rising repositories |
+| 🤖 AI and ML | arXiv (cs.LG, cs.AI, cs.CL, cs.CV, cs.RO), Hugging Face, OpenAI, Google DeepMind, MIT News, Simon Willison |
+| 🔬 Tiny and edge AI | Hackaday, Arduino, Raspberry Pi, Adafruit, CNX Software, Espressif, GitHub TinyML and ESP32 repos |
+| 🚀 Space | NASA, Spaceflight News API, Space.com, Universe Today |
+| 💻 Tech | Hacker News (official API), Lobsters, The Register, Ars Technica, IEEE Spectrum, Wired |
+| 🌍 World | Google News (tech, science, world), BBC, NPR, The Guardian |
+| 🛠️ Builders | GitHub fast-rising LLM repos, Product Hunt, dev.to |
+
+Source terms vary. Headlines and links only: Signal Radar never copies full articles.
+
+## 🚀 Quickstart
+
+```bash
+git clone https://github.com/shayanlabs/signal-radar && cd signal-radar
+
+# 1. the pipeline (Python 3.12+)
+cd pipeline
+python3 -m venv .venv && source .venv/bin/activate
+pip install -e ".[dev]"
+pytest -q                         # 45 tests, no network needed
+signal-radar check-sources        # which feeds answer right now
+signal-radar run                  # fetch, rank, invent ideas into ../data
+signal-radar digest --dry-run     # preview the email digest
+
+# 2. the website (Node 22+)
+cd ../web
+npm install
+npm run dev                       # http://localhost:3000
+```
+
+The default idea engine expects [Ollama](https://ollama.com) with a model such as `qwen3:1.7b`.
+Without it, `signal-radar run --no-llm` still works using template ideas.
+
+## 🗂️ Project layout
+
+```
+pipeline/   Python package: sources.yaml, fetchers, dedupe, rank, ideas, digest, CLI, tests
+web/        Next.js site that reads the JSON in data/
+data/       The pipeline's output, committed so the site can build from it
+ops/        Daily run script and systemd timer
+docs/       Architecture, deployment and a read-along learning guide
+```
+
+## 📚 Docs
+
+- [Architecture](docs/ARCHITECTURE.md): how the pieces fit and why
+- [Deploying](docs/DEPLOY.md): Vercel, the daily timer, bigger models, the email digest
+- [Learn the code](docs/learn/README.md): a plain-words guide with questions, for beginners
 
 ## 🤖 The idea engine
 
@@ -105,7 +154,7 @@ OpenAI-compatible API when you want sharper ideas.
 | Layer | Choice |
 |---|---|
 | Pipeline | Python 3.12 · feedparser · httpx · pydantic · pytest · ruff |
-| Website | Next.js (App Router) · TypeScript · Tailwind CSS |
+| Website | Next.js (App Router) · TypeScript · hand-written CSS (no UI framework) |
 | Data | Plain JSON files in `data/`, versioned in git |
 | Hosting | Vercel (free tier) |
 | CI | GitHub Actions |
@@ -113,13 +162,15 @@ OpenAI-compatible API when you want sharper ideas.
 ## 🗺️ Roadmap
 
 - [x] ✅ Repository, licence, community files
-- [ ] ⬜ Pipeline: sources file, fetchers, dedupe, ranking, `check-sources`
-- [ ] ⬜ Idea engine: Ollama provider, schema validation, retries
-- [ ] ⬜ Website: today's ideas, archive, news filters, idea pages
-- [ ] ⬜ Save and track ideas in the browser
-- [ ] ⬜ Daily email digest (off by default)
-- [ ] ⬜ CI, Dependabot, a daily scheduled run
-- [ ] ⬜ A public "shipped" log
+- [x] ✅ Pipeline: 57 sources, fetchers, dedupe, ranking, `check-sources` (45 tests)
+- [x] ✅ Idea engine: Ollama and OpenAI-compatible providers, schema validation, retries, fallback
+- [x] ✅ Website: today's ideas, archive with filters, news with search, idea pages, sources, RSS
+- [x] ✅ Save and track ideas in the browser
+- [x] ✅ Daily email digest (built, off by default)
+- [x] ✅ CI, Dependabot, daily timer script
+- [ ] ⬜ Live deployment on Vercel (needs the owner's login: see [DEPLOY.md](docs/DEPLOY.md))
+- [ ] ⬜ Sharper ideas with a larger default model and a tuned prompt
+- [ ] ⬜ A public "shipped" log, curated in `data/shipped.json`
 - [ ] ⬜ Community: ideas submitted by visitors
 
 ## 🤝 Contributing

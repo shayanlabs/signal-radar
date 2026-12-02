@@ -10,13 +10,13 @@ or a **bug report**.
 - Keep changes small and focused. One idea per pull request.
 - Every fetcher must respect the source's terms, set a clear user agent and cache its results.
 
-## Adding a source (planned workflow)
+## Adding a source
 
 1. Add one entry to `pipeline/sources.yaml` with a name, topic, type, URL and a note on the source's terms.
-2. Run `check-sources` and make sure it answers.
+2. Run `signal-radar check-sources` and make sure it answers.
 3. Open a pull request. Say which topic it belongs to and why it is useful.
 
-## Development setup (planned)
+## Development setup
 
 ```bash
 # pipeline
@@ -27,8 +27,8 @@ pip install -e ".[dev]" && pytest
 cd web && npm install && npm run dev
 ```
 
-The commands above arrive with the first pipeline and web commits. Until then, open an issue to
-discuss what you would like to build.
+Run `ruff check .` and `ruff format .` in `pipeline/` before you push. New code needs a test, and tests must
+not use the network: save a sample feed and parse that.
 
 ## Pull request checklist
 

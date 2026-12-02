@@ -3,11 +3,14 @@
 from __future__ import annotations
 
 import argparse
+import json
 import logging
 import sys
 from collections import Counter
 
 from .config import get_settings
+from .digest import DigestError, build_digest, send_digest
+from .models import Report
 from .runner import collect, run_pipeline
 from .sources import SourcesError, load_sources
 
@@ -47,6 +50,26 @@ def cmd_check_sources(args: argparse.Namespace) -> int:
     return 1 if bad else 0
 
 
+def cmd_digest(args: argparse.Namespace) -> int:
+    settings = get_settings()
+    latest = settings.data_dir / "latest.json"
+    if not latest.is_file():
+        print("error: no data yet, run `signal-radar run` first", file=sys.stderr)
+        return 2
+    report = Report(**json.loads(latest.read_text(encoding="utf-8")))
+    digest = build_digest(report, settings.site_url)
+    if args.dry_run:
+        print(digest.text)
+        return 0
+    try:
+        send_digest(settings, digest)
+    except DigestError as exc:
+        print(f"digest not sent: {exc}", file=sys.stderr)
+        return 1
+    print("digest sent")
+    return 0
+
+
 def cmd_sources(_: argparse.Namespace) -> int:
     settings = get_settings()
     sources = load_sources(settings.sources_file, only_enabled=False)
@@ -69,6 +92,10 @@ def build_parser() -> argparse.ArgumentParser:
     check = sub.add_parser("check-sources", help="test every source and report what answers")
     check.add_argument("--all", action="store_true", help="include disabled sources")
     check.set_defaults(func=cmd_check_sources)
+
+    digest = sub.add_parser("digest", help="email today's digest (off unless enabled in .env)")
+    digest.add_argument("--dry-run", action="store_true", help="print the digest, send nothing")
+    digest.set_defaults(func=cmd_digest)
 
     listing = sub.add_parser("sources", help="count sources by topic")
     listing.set_defaults(func=cmd_sources)

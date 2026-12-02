@@ -38,6 +38,15 @@ class Settings:
     cache_dir: Path
     sources_file: Path
     digest_enabled: bool
+    digest_provider: str = "resend"
+    digest_from: str = ""
+    digest_to: str = ""
+    resend_api_key: str = ""
+    smtp_host: str = ""
+    smtp_port: int = 587
+    smtp_user: str = ""
+    smtp_password: str = ""
+    site_url: str = "https://signal-radar.vercel.app"
 
 
 def get_settings() -> Settings:
@@ -56,4 +65,13 @@ def get_settings() -> Settings:
         cache_dir=Path(env("SIGNAL_RADAR_CACHE_DIR", str(REPO_ROOT / ".cache"))),
         sources_file=Path(env("SIGNAL_RADAR_SOURCES", str(PIPELINE_DIR / "sources.yaml"))),
         digest_enabled=env("SIGNAL_RADAR_DIGEST_ENABLED", "false").lower() == "true",
+        digest_provider=env("SIGNAL_RADAR_DIGEST_PROVIDER", "resend").lower(),
+        digest_from=env("SIGNAL_RADAR_DIGEST_FROM", ""),
+        digest_to=env("SIGNAL_RADAR_DIGEST_TO", ""),
+        resend_api_key=env("SIGNAL_RADAR_RESEND_API_KEY", ""),
+        smtp_host=env("SIGNAL_RADAR_SMTP_HOST", ""),
+        smtp_port=int(env("SIGNAL_RADAR_SMTP_PORT", "587") or "587"),
+        smtp_user=env("SIGNAL_RADAR_SMTP_USER", ""),
+        smtp_password=env("SIGNAL_RADAR_SMTP_PASSWORD", ""),
+        site_url=env("SIGNAL_RADAR_SITE_URL", "https://signal-radar.vercel.app").rstrip("/"),
     )

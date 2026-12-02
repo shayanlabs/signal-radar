@@ -20,3 +20,6 @@ fi
 git commit -q -m "data: daily run $(date -u +%Y-%m-%d)"
 git push -q origin main
 echo "daily: published"
+
+# The digest is off unless SIGNAL_RADAR_DIGEST_ENABLED=true in .env; a failure never fails the run.
+signal-radar digest || echo "daily: digest not sent"
